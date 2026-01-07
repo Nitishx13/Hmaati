@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#a12628" />
+  <title>Trust & Values — HMaati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="HMaati">
+        <span class="brand-text"><span class="brand-name">HMaati</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="nav-link" href="explore.html">Explore Bihar</a>
+        <a class="nav-link" href="stories.html">Community Stories</a>
+        <a class="nav-link" href="share.html">Share Your Work</a>
+        <a class="nav-link" href="connect.html">Request a Connection</a>
+        <a class="nav-link" href="trust.html">Trust</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="share.html">Share</a>
+        <a class="btn btn-primary" href="join.html">Join</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section-alt" id="values">
+      <div class="container">
+        <div class="section-head">
+          <h2>Trust & Values</h2>
+          <p>Real people, real stories. Respect for culture and craft.</p>
+        </div>
+
+        <div class="grid values">
+          <div class="value">
+            <h3>Manual verification</h3>
+            <p>Less noise, more trust. Profiles are reviewed manually.</p>
+          </div>
+          <div class="value">
+            <h3>No spam, no shortcuts</h3>
+            <p>Community-first. We respect your time and the culture.</p>
+          </div>
+          <div class="value">
+            <h3>Connections — not listings</h3>
+            <p>Not a marketplace. Relationships first, deals later.</p>
+          </div>
+          <div class="value">
+            <h3>Shared growth</h3>
+            <p>When one creator grows, Bihar’s name grows with them.</p>
+          </div>
+        </div>
+
+        <div class="closing">
+          <h3>HMaati — People rooted in soil, for the world.</h3>
+          <p class="muted">Backend note: forms create internal leads (frontend demo). Actual routing happens after admin review.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="adsense-slot">
+    <div class="container">
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-0000000000000000"
+        data-ad-slot="0000000000"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="footer-title">HMaati</span>
+        </div>
+        <p class="footer-text">From Bihar’s soil — to the world. Community, trust, and real connections.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer links">
+        <a href="explore.html">Explore</a>
+        <a href="stories.html">Stories</a>
+        <a href="share.html">Share</a>
+        <a href="connect.html">Connect</a>
+      </div>
+
+      <div class="footer-small">
+        <div>© <span id="year"></span> HMaati</div>
+        <button class="linklike" type="button" id="viewLeadsBtn">View my submissions</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <div class="toast-title" id="toastTitle">Done</div>
+    <div class="toast-text" id="toastText">Request received.</div>
+  </div>
+
+  <dialog class="modal" id="leadsModal" aria-label="My submissions">
+    <div class="modal-head">
+      <div>
+        <div class="modal-title">My submissions (local)</div>
+        <div class="modal-sub">Saved only in your browser — for demo purposes.</div>
+      </div>
+      <button class="icon-btn" type="button" id="closeModalBtn" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body" id="leadsList"></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" id="clearLeadsBtn">Clear</button>
+      <button class="btn btn-primary" type="button" id="closeModalBtn2">Close</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
